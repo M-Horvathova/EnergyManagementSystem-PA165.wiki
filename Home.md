@@ -1,3 +1,3 @@
-# Welcome to the EnergyManagementSystem-PA165 wiki!
+# Welcome to the Energy Management System wiki!
 
 Entities - User, House, Address, SmartMeter, MeterLog
