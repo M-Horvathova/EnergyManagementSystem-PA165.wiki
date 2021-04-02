@@ -1,6 +1,6 @@
 # Welcome to the Energy Management System wiki!
 
-Entities - User, House, Address, SmartMeter, MeterLog
+Currently added entities - User, House, Address, SmartMeter, MeterLog
 
 [Use-case diagram](https://drive.google.com/file/d/1B7fIW2zXhifUxaKPfdBPNrEoeCAxBESl/view?usp=sharing)
 
