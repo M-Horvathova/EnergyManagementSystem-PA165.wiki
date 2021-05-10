@@ -1,1 +1,1 @@
-In order to have access to the web app, run 
+In order to have access to the web app, run `mvn clean install && cd web && mvn cargo:run`.
