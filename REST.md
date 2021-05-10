@@ -1,5 +1,5 @@
 # REST api
-REST api source code is in the _rest_ project folder. The application uses in-memory database, which is started via the _mvn cargo:run_ command, run from the rest folder. 
+REST api source code is in the `rest` project folder. The application uses in-memory database, which is started via the `mvn cargo:run` command, run from the rest folder. 
 
 ## Endpoints
 ### /houses
