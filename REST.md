@@ -24,7 +24,7 @@ Delete one house by ID\
 Get all Houses for user with given ID\
 `curl -i -X GET http://localhost:8080/pa165/rest/houses/findByUser/1`
 
-### Meter logs
+### /meterlogs
 Get meter log by ID\
 `curl -i -X GET http://localhost:8080/pa165/rest/meterlogs/1`
 
