@@ -1,5 +1,5 @@
 # REST api
-REST api source code is in the `web` project folder. The application uses in-memory database, which is started via the `mvn cargo:run` command, run from the rest folder.  
+REST api source code is in the `web` project folder. The application uses in-memory database, which is started via the `mvn cargo:run` command, run from this folder.  
 Below can be found examples of cURL commands available in the api. They will run on Linux OS, on Windows the special characters need to be escaped (or alternatively, Git Bash can be used).
 
 ## Swagger documentation
